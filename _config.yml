@@ -1,0 +1,12 @@
+title: "Gitlab"
+exclude:
+  - ".claude"
+  - ".editorconfig"
+  - ".github"
+  - ".gitignore"
+  - ".gitlab-ci.yml"
+  - "README.md"
+  - "docker-compose.yml"
+  - "docs"
+  - "infra"
+  - "src"
